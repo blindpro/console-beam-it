@@ -1,0 +1,11 @@
+*.exe
+*.ogg
+*.vscode/
+*.ini
+*.dat
+*.pk
+pack_creator.nvgt
+Makefile
+*__pycache__/
+*.json
+tester.py
